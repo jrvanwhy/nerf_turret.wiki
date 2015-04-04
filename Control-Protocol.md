@@ -4,6 +4,7 @@
 * **Multiple commands:** Both incoming and outgoing commands may be concatenated together into a single mailbox message (for efficiency). For example, both the Set Yaw and Set Pitch commands may be sent in a single message by concatenating them.
 * **Bounds checking:** If a position command is sent which commands an out-of-range position, the position target will be clamped between the minimum and maximum bounds.
 * **Yaw gear ratio:** The yaw gear ratio is (36/12) * (56/8) = 21. Thus the yaw commands are in units of 1/21 degrees.
+* **Ignoring commands:** The NXT will ignore all commands (except Abort) during calibration (which occurs at startup). Additionally, it will ignore all commands after an EStop has occurred.
 
 # Host -> NXT Commands
 
@@ -81,7 +82,7 @@ The message IDs intentionally start at 1; for safety reasons, ID 0 is invalid an
 * **ID:** 14
 * **Description:** This will terminate the NXT program, powering off the motors.
 * **Format:** Single byte: 0x0E
-* **Additional Information:** This will cause it to forget its calibration. Yaw will need to be re-calibrated before the next startup!
+* **Additional Information:** This will cause it to forget its calibration. Yaw will need to be re-calibrated before the next startup! This is the only command the NXT will respond to during calibration.
 
 # NXT -> Host Messages
 
