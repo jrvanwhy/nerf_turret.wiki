@@ -46,3 +46,4 @@
 * **ID:**8
 * **Description:** This will start shooting darts from the Nerf gun
 * **Format:** Single byte: 0x08
+* **Additional Information:** **NEEDS CLARIFICATION:** What if it is shooting due to a Shoot Once command?
