@@ -6,6 +6,8 @@
 
 # Host -> NXT Commands
 
+The message IDs intentionally start at 1; for safety reasons, ID 0 is invalid and will result in an EStop.
+
 ### Set Yaw
 * **ID:** 1
 * **Description:** Sets the position target for the yaw controller.
@@ -73,3 +75,9 @@
 ### Query Pitch
 * **ID:** 13
 * **Description/Format:** See the Query Yaw command, ID 12
+
+### Abort
+* **ID:** 14
+* **Description:** This will terminate the NXT program, powering off the motors.
+* **Format:** Single byte: 0x0E
+* **Additional Information:** This will cause it to forget its calibration. Yaw will need to be re-calibrated before the next startup!
