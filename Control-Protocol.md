@@ -34,7 +34,15 @@
 * **ID:** 6
 * **Description:** This will fire a single dart from the Nerf gun
 * **Format:** Single byte: 0x06
-* **Additional Information:** **NEEDS CLARIFICATION:** What if we're already firing continuously? How do we handle the interaction between Shoot Once and Shoot Begin/Shoot End?
+* **Additional Information:** This will not do anything if the NXT believes the gun to be out of ammo. **NEEDS CLARIFICATION:** What if we're already firing continuously? How do we handle the interaction between Shoot Once and Shoot Begin/Shoot End?
 
 ### Shoot Begin
-* **ID:**
+* **ID:** 7
+* **Description:** This will begin continuously shooting darts from the Nerf gun.
+* **Format:** Single byte: 0x07
+* **Additional Information:** This will not do anything if the NXT believes the gun to be out of darts. It will automatically stop shooting when the magazine has run out.
+
+### Shoot End
+* **ID:**8
+* **Description:** This will start shooting darts from the Nerf gun
+* **Format:** Single byte: 0x08
