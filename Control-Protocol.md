@@ -3,6 +3,7 @@
 * **Program name:** The name of the program is nerf.rxe
 * **Multiple commands:** Both incoming and outgoing commands may be concatenated together into a single mailbox message (for efficiency). For example, both the Set Yaw and Set Pitch commands may be sent in a single message by concatenating them.
 * **Bounds checking:** If a position command is sent which commands an out-of-range position, the position target will be clamped between the minimum and maximum bounds.
+* **Yaw gear ratio:** The yaw gear ratio is (36/12) * (56/8) = 21. Thus the yaw commands are in units of 1/21 degrees.
 
 # Host -> NXT Commands
 
