@@ -81,3 +81,11 @@ The message IDs intentionally start at 1; for safety reasons, ID 0 is invalid an
 * **Description:** This will terminate the NXT program, powering off the motors.
 * **Format:** Single byte: 0x0E
 * **Additional Information:** This will cause it to forget its calibration. Yaw will need to be re-calibrated before the next startup!
+
+# NXT -> Host Messages
+
+### Current Yaw Position
+* **ID:** 1
+* **Description:** This reports the current yaw position to the host.
+* **Format:** Three bytes: 0x01 LSB MSB. This contains the position as a little-endian two's-complement 16-bit integer.
+* **Additional Information:** This is a response to the Query Yaw command. It follows a format similar to the Set Yaw command
