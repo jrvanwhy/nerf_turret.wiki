@@ -94,3 +94,9 @@ The message IDs intentionally start at 1; for safety reasons, ID 0 is invalid an
 ### Current Pitch Position
 * **ID:** 2
 * **Description/Format/Information:** See the Current Yaw Position command, ID 1, but for the pitch axis.
+
+### Emergency Stopped
+* **ID:** 3
+* **Description:** Indicates that an emergency stop has occurred.
+* **Format:** One byte: 0x03
+* **Additional Information:** The EStop cause will be displayed on the NXT screen.
