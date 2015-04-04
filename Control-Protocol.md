@@ -27,8 +27,9 @@
 
 ### Zero Yaw
 * **ID:** 5
-* **Description:** **NEEDS CLARIFICATION:** Does this set the zero point for the yaw controller to the current position or the current setpoint? Does it do something else? What should it do to the yaw limits -- adjust them to compensate for the new zero, or keep them the same relative to zero?
+* **Description:** This will set the zero point for the yaw controller to its current position
 * **Format:** Just one byte: 0x05
+* **Additional Information:** This will update the bounds on yaw position so they represent the same physical position (but have different numerical values).
 
 ### Shoot Once
 * **ID:** 6
