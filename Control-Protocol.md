@@ -14,9 +14,13 @@
 
 ### Set Pitch
 * **ID:** 2
-* **Description/Format/Information:** Identical to the Set Yaw command, ID 1, above, except it applies to the pitch controller.
+* **Description/Format/Information:** Identical to the Set Yaw command, ID 1, except it applies to the pitch controller.
 
 ### Set Relative Yaw
 * **ID:** 3
 * **Description:** Sets the yaw controller's setpoint relative to the _current_ position of the yaw motors.
 * **Format/Additional Information:** Same as for the Set Yaw command.
+
+### Set Relative Pitch
+* **ID:** 4
+* **Description/Format/Information:** Indentical to the Set Relative Yaw command, ID 3, except for pitch.
