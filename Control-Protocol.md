@@ -64,3 +64,8 @@
 ### Enable Pitch
 * **ID:** 11
 * **Description/Format/Information:** See the Enable Yaw command, ID 10
+
+### Query Yaw
+* **ID:** 12
+* **Description:** This will cause the NXT to transmit message 0 (Current Yaw Position) back to the host PC
+* **Format:** Single byte: 0x0C
