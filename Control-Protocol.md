@@ -99,4 +99,4 @@ The message IDs intentionally start at 1; for safety reasons, ID 0 is invalid an
 * **ID:** 3
 * **Description:** Indicates that an emergency stop has occurred.
 * **Format:** One byte: 0x03
-* **Additional Information:** The EStop cause will be displayed on the NXT screen.
+* **Additional Information:** The EStop cause will be displayed on the NXT screen. An EStop will cease all further communications with the host computer.
