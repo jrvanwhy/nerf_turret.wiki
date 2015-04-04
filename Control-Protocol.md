@@ -14,7 +14,7 @@
 
 ### Set Pitch
 * **ID:** 2
-* **Description/Format/Information:** Identical to the Set Yaw command, ID 1, except it applies to the pitch controller.
+* **Description/Format/Information:** Identical to the Set Yaw command, ID 1, except it applies to the pitch controller and has a different ID.
 
 ### Set Relative Yaw
 * **ID:** 3
@@ -24,3 +24,8 @@
 ### Set Relative Pitch
 * **ID:** 4
 * **Description/Format/Information:** Indentical to the Set Relative Yaw command, ID 3, except for pitch.
+
+### Zero Yaw
+* **ID:** 5
+* **Description:** **NEEDS CLARIFICATION:** Does this set the zero point for the yaw controller to the current position or the current setpoint? Does it do something else? What should it do to the yaw limits -- adjust them to compensate for the new zero, or keep them the same relative to zero?
+* **Format:** Just one byte: 0x05
