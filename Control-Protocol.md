@@ -54,3 +54,9 @@
 * **Description:** This will cause the Nerf blaster's flywheel to spin up without firing darts.
 * **Format:** Single byte: 0x09
 * **Additional Information:** This will override a Shoot Once or Shoot Begin command, preventing firing while still spinning up the flywheel.
+
+### Enable Yaw
+* **ID:** 10
+* **Description:** This will immediately power on the yaw motor, commanding it to move to the existing setpoint.
+* **Format:** Single byte: 0x0A
+* **Additional Information:** The auto-power-off function of the yaw control will still be active.
