@@ -29,3 +29,12 @@
 * **ID:** 5
 * **Description:** **NEEDS CLARIFICATION:** Does this set the zero point for the yaw controller to the current position or the current setpoint? Does it do something else? What should it do to the yaw limits -- adjust them to compensate for the new zero, or keep them the same relative to zero?
 * **Format:** Just one byte: 0x05
+
+### Shoot Once
+* **ID:** 6
+* **Description:** This will fire a single dart from the Nerf gun
+* **Format:** Single byte: 0x06
+* **Additional Information:** **NEEDS CLARIFICATION:** What if we're already firing continuously? How do we handle the interaction between Shoot Once and Shoot Begin/Shoot End?
+
+### Shoot Begin
+* **ID:**
