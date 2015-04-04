@@ -69,3 +69,7 @@
 * **ID:** 12
 * **Description:** This will cause the NXT to transmit message 0 (Current Yaw Position) back to the host PC
 * **Format:** Single byte: 0x0C
+
+### Query Pitch
+* **ID:** 13
+* **Description/Format:** See the Query Yaw command, ID 12
