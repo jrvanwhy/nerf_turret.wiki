@@ -89,3 +89,7 @@ The message IDs intentionally start at 1; for safety reasons, ID 0 is invalid an
 * **Description:** This reports the current yaw position to the host.
 * **Format:** Three bytes: 0x01 LSB MSB. This contains the position as a little-endian two's-complement 16-bit integer.
 * **Additional Information:** This is a response to the Query Yaw command. It follows a format similar to the Set Yaw command
+
+### Current Pitch Position
+* **ID:** 2
+* **Description/Format/Information:** See the Current Yaw Position command, ID 1, but for the pitch axis.
