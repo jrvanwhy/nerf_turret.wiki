@@ -35,29 +35,21 @@ The message IDs intentionally start at 1; for safety reasons, ID 0 is invalid an
 * **Format:** Just one byte: 0x05
 * **Additional Information:** This will update the bounds on yaw position so they represent the same physical position (but have different numerical values).
 
-### Shoot Once
-* **ID:** 6
-* **Description:** This will fire a single dart from the Nerf gun
-* **Format:** Single byte: 0x06
-* **Additional Information:** This will not do anything if the NXT believes the gun to be out of ammo. If already firing continuously, this will not do anything.
-
 ### Shoot Begin
 * **ID:** 7
 * **Description:** This will begin continuously shooting darts from the Nerf gun.
 * **Format:** Single byte: 0x07
-* **Additional Information:** This will not do anything if the NXT believes the gun to be out of darts. It will automatically stop shooting when the magazine has run out.
 
 ### Shoot End
 * **ID:** 8
-* **Description:** This will start shooting darts from the Nerf gun
+* **Description:** This will stop shooting darts from the Nerf gun
 * **Format:** Single byte: 0x08
-* **Additional Information:** This will terminate a Shoot Once command early, even if the dart has not been fired yet.
 
 ### Intimidate
 * **ID:** 9
 * **Description:** This will cause the Nerf blaster's flywheel to spin up without firing darts.
 * **Format:** Single byte: 0x09
-* **Additional Information:** This will override a Shoot Once or Shoot Begin command, preventing firing while still spinning up the flywheel.
+* **Additional Information:** This will override a Shoot Begin command, preventing firing while still spinning up the flywheel.
 
 ### Enable Yaw
 * **ID:** 10
