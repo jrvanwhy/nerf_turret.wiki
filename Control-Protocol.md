@@ -14,7 +14,6 @@ The message IDs intentionally start at 1; for safety reasons, ID 0 is invalid an
 * **ID:** 1
 * **Description:** Sets the position target for the yaw controller.
 * **Format:** 3 byte message: "0x01 LSB MSB". The position is a two's-complement 16 bit integer (with a little endian byte order).
-* **Additional Information:** If the new setpoint is different from the previous setpoint, this will power on the motor to track the new target.
 
 ### Set Pitch
 * **ID:** 2
@@ -50,16 +49,6 @@ The message IDs intentionally start at 1; for safety reasons, ID 0 is invalid an
 * **Description:** This will cause the Nerf blaster's flywheel to spin up without firing darts.
 * **Format:** Single byte: 0x09
 * **Additional Information:** This will override a Shoot Begin command, preventing firing while still spinning up the flywheel.
-
-### Enable Yaw
-* **ID:** 10
-* **Description:** This will immediately power on the yaw motor, commanding it to move to the existing setpoint.
-* **Format:** Single byte: 0x0A
-* **Additional Information:** The auto-power-off function of the yaw control will still be active.
-
-### Enable Pitch
-* **ID:** 11
-* **Description/Format/Information:** See the Enable Yaw command, ID 10
 
 ### Query Yaw
 * **ID:** 12
